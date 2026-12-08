@@ -1,0 +1,23 @@
+.logo {
+  font-size: 40px;
+  font-weight: 500;
+  color: var(--bondia-color-forest);
+}
+
+.logoI {
+  position: relative;
+  display: inline-block;
+  font-size: 0.9em;
+}
+
+.logoI::before {
+  content: "";
+  position: absolute;
+  width: 0.16em;
+  height: 0.16em;
+  background-color: var(--bondia-color-sunlight);
+  border-radius: 50%;
+  top: 0.36em;
+  left: 50%;
+  transform: translateX(-50%);
+}

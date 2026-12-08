@@ -1,4 +1,4 @@
-import { createTheme } from "@mantine/core";
+import { createTheme, type CSSVariablesResolver } from "@mantine/core";
 
 export const theme = createTheme({
   colors: {
@@ -26,4 +26,16 @@ export const theme = createTheme({
     lilac: "#E5DCEB",
     forest: "#34473E",
   },
+});
+
+export const cssVariablesResolver: CSSVariablesResolver = (theme) => ({
+  variables: {
+    "--bondia-color-cloud": theme.other.cloud,
+    "--bondia-color-sunlight": theme.other.sunlight,
+    "--bondia-color-sky": theme.other.sky,
+    "--bondia-color-lilac": theme.other.lilac,
+    "--bondia-color-forest": theme.other.forest,
+  },
+  light: {},
+  dark: {},
 });
