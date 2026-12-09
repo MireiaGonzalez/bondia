@@ -12,16 +12,20 @@
   justify-content: center;
   padding: clamp(24px, 5vw, 80px);
   min-width: 0;
+  position: relative;
 }
 
-.title {
-  color: var(--bondia-color-forest);
-  font-weight: 600;
+.illustration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
 }
 
-.description {
-  color: var(--mantine-color-sage-8);
-  max-width: 40ch;
+.illustration svg {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .loginSection {
@@ -31,6 +35,7 @@
   align-items: center;
   justify-content: center;
   min-width: 0;
+  padding: 2rem;
 }
 
 @media (max-width: $mantine-breakpoint-sm) {
@@ -40,11 +45,16 @@
 
   .brandSection {
     flex: none;
-    padding: 2rem;
+    flex-direction: column;
+    padding: 2rem 0 0;
+    gap: 1.5rem;
   }
 
-  .loginSection {
-    flex: 1;
-    padding: 2rem;
+  .illustration {
+    position: static;
+  }
+
+  .brandContent {
+    padding-inline: 2rem;
   }
 }

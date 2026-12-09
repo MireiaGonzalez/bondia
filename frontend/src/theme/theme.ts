@@ -36,6 +36,8 @@ export const cssVariablesResolver: CSSVariablesResolver = (theme) => ({
     "--bondia-color-lilac": theme.other.lilac,
     "--bondia-color-forest": theme.other.forest,
   },
-  light: {},
+  light: {
+    "--mantine-color-text": "var(--bondia-color-forest)",
+  },
   dark: {},
 });

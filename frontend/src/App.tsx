@@ -1,6 +1,6 @@
 import { Route, Routes } from "react-router";
-import { LoginPage } from "./auth/LoginPage";
-import { RegisterPage } from "./auth/RegisterPage";
+import { LoginPage } from "./features/auth/pages/login/LoginPage";
+import { RegisterPage } from "./features/auth/pages/register/RegisterPage";
 
 function App() {
   return (
