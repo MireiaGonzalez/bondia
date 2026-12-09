@@ -1,0 +1,50 @@
+.main {
+  display: flex;
+  flex-direction: row;
+  min-height: 100dvh;
+}
+
+.brandSection {
+  flex: 0 0 45%;
+  background-color: var(--mantine-color-sage-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(24px, 5vw, 80px);
+  min-width: 0;
+}
+
+.title {
+  color: var(--bondia-color-forest);
+  font-weight: 600;
+}
+
+.description {
+  color: var(--mantine-color-sage-8);
+  max-width: 40ch;
+}
+
+.loginSection {
+  flex: 1;
+  background-color: var(--bondia-color-cloud);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+
+@media (max-width: $mantine-breakpoint-sm) {
+  .main {
+    flex-direction: column;
+  }
+
+  .brandSection {
+    flex: none;
+    padding: 2rem;
+  }
+
+  .loginSection {
+    flex: 1;
+    padding: 2rem;
+  }
+}
